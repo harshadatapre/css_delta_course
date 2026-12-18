@@ -5,3 +5,58 @@
 h3 {
     color: purple;
 }
+
+h1 {
+    color: #b92b27;
+}
+
+#login {
+    background-color: white;
+}
+
+#signup {
+    background-color: #b92b27;
+    color: white;
+}
+
+.upvote {
+    background-color: green;
+    color: aliceblue;
+}
+
+/* descendant selector */
+.post a {
+    color: purple;
+    background-color: yellow;
+}
+
+/* descendent selector mein multiple selectors ko skip karke element select kar sakte hai like "nav a"*/
+nav ul li a {
+    color: hotpink;
+}
+
+p + h3 {
+    text-decoration: underline;
+}
+
+.upvote + button {
+    background-color: cornflowerblue;
+    color: black;
+}
+
+/* in chilid selector we can go only one level inside */
+div > input {
+    background-color: darksalmon;
+}
+
+input[type="text"] {
+    color: red;
+}
+
+input[type="password"] {
+    color: green;
+}
+
+input[type] {
+    background-color: ghostwhite;
+}
