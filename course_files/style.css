@@ -60,3 +60,51 @@ input[type="password"] {
 input[type] {
     background-color: ghostwhite;
 }
+
+button:hover {
+    background-color: black;
+    color: white;
+}
+
+h3:hover {
+    text-decoration: none;
+}
+
+button:active {
+    background-color: hotpink;
+    color: black;
+}
+
+p:active {
+    font-weight: bold;
+    color: green;
+}
+
+input[type="radio"]:checked + label {
+    color: red;
+    font-weight: bold;
+}
+
+.post:nth-of-type(2) {
+    background-color: blanchedalmond;
+}
+
+h1::first-letter {
+    color: green;
+}
+
+p::first-line {
+    color: green;
+}
+
+p::selection {
+    background-color: rgba(230, 230, 70, 0.933);
+}
+
+h3 {
+    background-color: yellow;
+}
+
+h3 {
+    background-color: blue;
+}
