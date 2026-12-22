@@ -1,10 +1,87 @@
-div {
+/* alpha channel */
+/* div {
     height: 200px;
     width: 200px;
     background-color: #ff0000ff;
-}
+} */
 
-#opacity {
+/* opacity */
+/* #opacity {
     background-color: rgba(253, 149, 23, 0.946);
     opacity: 0.5;
+} */
+
+/* transitions */
+/* div {
+    height: 100px;
+    width: 100px;
+    background-color: rgb(34, 255, 0.5);
+    margin: 0 auto;
+    margin-top: 10px;
+    transition: margin-top 2s ease-in .2s;
 }
+
+div:hover {
+    margin-top: 400px;
+    background-color: pink;
+} */
+
+/* transform */
+/* section {
+    margin-top: 100px;
+}
+
+div {
+    width: 200px;
+    height: 50px;
+    text-align: center;
+    background-color: #7aa874;
+    border: 2px solid black;
+    margin: 10px auto;
+}
+
+div:nth-of-type(2n) {
+    background-color: #f7db6a;
+}
+
+div:nth-of-type(3n) {
+    background-color: #ebb02d;
+} */
+
+/* transform - rotate */
+/* #one {  
+    transform: rotate(45deg);
+} */
+
+/* transform - scale */
+/* #two {
+    transform: scale(0.5);
+    /*transform: scale(0.5, 2);*/  /* (x, y) */
+    /* transform:scaleX(2);   */
+    /* transform: scaleY(2); */
+/* }  */
+
+/* transform - translate */
+/* #three {
+    transform: translate(100px, 100px);
+} */
+
+/* transform - skew */
+/* #four {
+    transform: skew(30deg);
+}
+
+#five {
+    transform: rotate(30deg) translate(150px);
+} */
+
+/* box shadow */
+/* div {
+    width: 200px;
+    height: 50px;
+    text-align: center;
+    background-color: #7aa874;
+    margin: 10px auto;
+    box-shadow: 2px 2px 8px yellow;
+} */
+
